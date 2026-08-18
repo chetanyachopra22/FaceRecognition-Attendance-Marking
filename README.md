@@ -1,3 +1,5 @@
+
+
 # FaceRecognition-Attendance-Marking
 FaceRecognition Attendance Marking System 
 
@@ -6,7 +8,7 @@ FaceRecognition Attendance Marking System
 * Microsoft Cognitive Services
 * dlib
 * SQLite 
-* openpxyl
+* openpyxl
 
 Uses Micosoft Cognitive Face API to recognizes faces in picture from cctv or clicked from mobile devices (source can varry) and marks the attendace of each student present in picture
 
